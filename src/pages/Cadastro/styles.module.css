@@ -1,0 +1,112 @@
+.tela {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+}
+
+
+.logoArea {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 80px;
+}
+
+.logo {
+  width: 720px;
+  height: auto;
+}
+
+
+.container {
+  position: relative;
+  right: 8%;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  color: #fff;
+}
+
+.container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+  max-width: 450px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+label {
+  font-weight: 500;
+  color: #ffffff;
+  margin-bottom: 8px;
+  margin-left: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 15px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+  background: #ffffff;
+  color: #1d1d1f;
+  font-size: 1.05rem;
+  outline: none;
+  transition: border-color 0.3s, background 0.3s;
+}
+
+input::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+
+input:focus {
+  border-color: var(--verde-principal);
+  background: #ffffff;
+}
+
+
+.botao {
+  align-self: flex-start;
+  margin-top: 10px;
+  background-color: #ffffff;
+  color: #4a5d2c;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 28px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.botao:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.04);
+}
+
+.pagina {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  justify-content: space-between;
+}
